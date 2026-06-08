@@ -23,10 +23,6 @@ codecrafters submit
 
 Time to move on to the next stage!
 
-# Stage 2 & beyond
-
-Note: This section is for stages 2 and beyond.
-
 1. Ensure you have `uv` installed locally
 1. Run `./your_program.sh` to run your program, which is implemented in
    `app/main.py`.
